@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.qulipta.com/",
+  "path": "index",
+  "timestamp": "2026-04-17T12:59:31.702Z",
+  "title": "QULIPTA® (atogepant) for Migraine Prevention",
+  "template": "homepage",
+  "blocks": [
+    "hero-pharma",
+    "columns-product",
+    "columns-callout",
+    "tabs-quiz",
+    "columns-savings",
+    "columns-cta",
+    "quote-testimonial"
+  ]
+}

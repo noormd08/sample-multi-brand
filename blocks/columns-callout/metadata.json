@@ -1,0 +1,38 @@
+{
+  "variantName": "columns-callout",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-04-17T12:43:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.qulipta.com/",
+    "originPage": "Qulipta homepage - comparison callout section",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "callout-comparison",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + subheading + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "comparison callout sections",
+      "promotional image + text with gradient background",
+      "feature comparison CTAs"
+    ],
+    "notSuitableFor": [
+      "light background layouts",
+      "multi-row column content"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-17T12:43:00.000Z"
+  }
+}

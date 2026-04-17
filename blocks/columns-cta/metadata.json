@@ -1,0 +1,38 @@
+{
+  "variantName": "columns-cta",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-04-17T12:43:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.qulipta.com/",
+    "originPage": "Qulipta homepage - find a doctor callout section",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "call-to-action",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + paragraph + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "call-to-action sections with image",
+      "find a doctor or contact sections",
+      "image + text + button layouts"
+    ],
+    "notSuitableFor": [
+      "multi-row layouts",
+      "dark background CTAs"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-17T12:43:00.000Z"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "variantName": "tabs-quiz",
+  "baseBlock": "tabs",
+  "version": "1.0.0",
+  "created": "2026-04-17T12:43:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.qulipta.com/",
+    "originPage": "Qulipta homepage - interactive quiz section",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "interactive-quiz",
+    "imagePattern": "icon"
+  },
+  "contentPattern": {
+    "structure": "question + 5 options with answer content",
+    "buttonCount": 5,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "interactive quiz or poll sections",
+      "patient journey selection tools",
+      "multi-option selection with personalized responses"
+    ],
+    "notSuitableFor": [
+      "simple tabbed content sections",
+      "FAQ-style tabs"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-17T12:43:00.000Z"
+  }
+}

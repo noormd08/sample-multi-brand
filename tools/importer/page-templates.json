@@ -1,0 +1,137 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.qulipta.com/"
+      ],
+      "description": "Qulipta homepage - pharmaceutical product landing page",
+      "blocks": [
+        {
+          "name": "hero-pharma",
+          "instances": [
+            ".abbv-background-container.hero-home"
+          ]
+        },
+        {
+          "name": "columns-product",
+          "instances": [
+            ".abbv-container.qulipta-home-clinical"
+          ]
+        },
+        {
+          "name": "columns-callout",
+          "instances": [
+            ".abbv-container.callout.callout-temple.container-gradient-full"
+          ]
+        },
+        {
+          "name": "tabs-quiz",
+          "instances": [
+            ".abbv-info-tree.infotree-home"
+          ]
+        },
+        {
+          "name": "columns-savings",
+          "instances": [
+            ".abbv-container.qulipta-savings-card"
+          ]
+        },
+        {
+          "name": "columns-cta",
+          "instances": [
+            ".abbv-container.callout.migraine-mode:not(.callout-temple)"
+          ]
+        },
+        {
+          "name": "quote-testimonial",
+          "instances": [
+            ".abbv-background-container.container-border.container-power.container-copy-image"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero",
+          "selector": ".abbv-background-container.hero-home",
+          "style": null,
+          "blocks": [
+            "hero-pharma"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Product Introduction",
+          "selector": ".abbv-container.qulipta-home-clinical",
+          "style": null,
+          "blocks": [
+            "columns-product"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Comparison Callout",
+          "selector": ".abbv-container.callout.callout-temple.container-gradient-full",
+          "style": "teal-gradient",
+          "blocks": [
+            "columns-callout"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4",
+          "name": "Interactive Quiz",
+          "selector": ".abbv-info-tree.infotree-home",
+          "style": null,
+          "blocks": [
+            "tabs-quiz"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Savings Card",
+          "selector": ".abbv-container.qulipta-savings-card",
+          "style": null,
+          "blocks": [
+            "columns-savings"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-6",
+          "name": "Find a Doctor Callout",
+          "selector": ".abbv-container.callout.migraine-mode:not(.callout-temple)",
+          "style": null,
+          "blocks": [
+            "columns-cta"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-7",
+          "name": "Patient Testimonial",
+          "selector": ".abbv-background-container.container-border.container-power",
+          "style": "light-bordered",
+          "blocks": [
+            "quote-testimonial"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-8",
+          "name": "Important Safety Information",
+          "selector": ".abbv-inline-safety",
+          "style": null,
+          "blocks": [],
+          "defaultContent": [
+            ".atogepent-dtc-isi"
+          ]
+        }
+      ]
+    }
+  ]
+}

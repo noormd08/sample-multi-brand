@@ -1,0 +1,38 @@
+{
+  "variantName": "columns-savings",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-04-17T12:43:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.qulipta.com/",
+    "originPage": "Qulipta homepage - savings card section",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "savings-promotion",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "heading + paragraph + CTA + image + disclaimer",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "savings or promotional card sections",
+      "image + text with disclaimer layouts",
+      "insurance or financial benefit sections"
+    ],
+    "notSuitableFor": [
+      "simple image + text without disclaimers",
+      "dark background sections"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-17T12:43:00.000Z"
+  }
+}
